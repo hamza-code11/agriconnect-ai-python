@@ -1,0 +1,6 @@
+﻿tensorflow==2.22.0
+fastapi
+uvicorn[standard]
+pillow
+numpy
+python-multipart

@@ -1,0 +1,28 @@
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# TensorFlow / training temporary files
+*.log
+*.tmp/
+
+# Dataset (large files)
+datasets/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
